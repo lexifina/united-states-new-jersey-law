@@ -1,0 +1,15 @@
+# P.L.1999, c.43. — Establishes requirements concerning refund and rate change notices cable television companies must provide to  subscribers.*
+
+CHAPTER 43 An Act concerning cable television companies and supplementing chapter 5A of Title 48 of the Revised Statutes. Be It Enacted by the Senate and General Assembly of the State of New Jersey: C.48:5A-11b. Notice to subscribers of refund liability, rate decreases. 1. Notice to subscribers of refund liability and ordered rate decreases shall commence concurrent with subscriber credits within the next billing cycle following approval of the refund liability statement by the appropriate agency, whether the Board of Public Utilities for basic rates, or the Federal Communications Commission for cable programming service rates. 2. This act shall take effect immediately. Approved March 12, 1999.
+
+An Act concerning cable television companies and supplementing chapter 5A of Title 48 of the Revised Statutes. Be It Enacted by the Senate and General Assembly of the State of New Jersey: C.48:5A-11b. Notice to subscribers of refund liability, rate decreases. 1. Notice to subscribers of refund liability and ordered rate decreases shall commence concurrent with subscriber credits within the next billing cycle following approval of the refund liability statement by the appropriate agency, whether the Board of Public Utilities for basic rates, or the Federal Communications Commission for cable programming service rates. 2. This act shall take effect immediately. Approved March 12, 1999.
+
+Be It Enacted by the Senate and General Assembly of the State of New Jersey: C.48:5A-11b. Notice to subscribers of refund liability, rate decreases. 1. Notice to subscribers of refund liability and ordered rate decreases shall commence concurrent with subscriber credits within the next billing cycle following approval of the refund liability statement by the appropriate agency, whether the Board of Public Utilities for basic rates, or the Federal Communications Commission for cable programming service rates. 2. This act shall take effect immediately. Approved March 12, 1999.
+
+C.48:5A-11b. Notice to subscribers of refund liability, rate decreases. 1. Notice to subscribers of refund liability and ordered rate decreases shall commence concurrent with subscriber credits within the next billing cycle following approval of the refund liability statement by the appropriate agency, whether the Board of Public Utilities for basic rates, or the Federal Communications Commission for cable programming service rates. 2. This act shall take effect immediately. Approved March 12, 1999.
+
+1. Notice to subscribers of refund liability and ordered rate decreases shall commence concurrent with subscriber credits within the next billing cycle following approval of the refund liability statement by the appropriate agency, whether the Board of Public Utilities for basic rates, or the Federal Communications Commission for cable programming service rates. 2. This act shall take effect immediately. Approved March 12, 1999.
+
+2. This act shall take effect immediately. Approved March 12, 1999.
+
+Approved March 12, 1999.
