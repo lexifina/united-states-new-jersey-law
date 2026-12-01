@@ -36,8 +36,8 @@ commits: one starting point, 1125 credited to a single chapter law, 6 for sectio
 that gained several laws between two captures, 7 for changes whose source note names no new law,
 6 for sections that left the file, and the documentation.
 
-Each section is one Markdown file, `title-<title>/<section>.md` (for N.J.S. 2A:4A-22, `title-2A/4A-22.md`; the
-Appendix A acts are in `appendix-A/`). The first line is `# N.J.S. <number>. <heading>`; then one paragraph or
+Each section is one Markdown file, `title-<title>/<section>.md` (for N.J.S. 2A:4A-22, `code/title-2A/4A-22.md`; the
+Appendix A acts are in `code/appendix-A/`). The first line is `# N.J.S. <number>. <heading>`; then one paragraph or
 designated provision per line (`- a.`, `  - (1)`, `    - (a)`, two spaces per level), so `git blame` names a commit for
 each provision; the last line is the section's source note as printed (`Source: L.1982, c.77, s.3; amended ...`).
 A number the file prints twice (an act saved under a number the Revised Statutes also use) gets `-2`.
