@@ -21,7 +21,7 @@
     }
   },
   "tool": "tools/nj.py",
-  "path": "united-states/new-jersey/statutes",
+  "path": "united-states/new-jersey/acts",
   "coverage": "9,664 dated versions of 65,081 files from 1948-01-01 to 2026-11-30: constitution 13 files; code 56,605 files; session laws 8,131 files, 1996-2026; administrative code 332 files",
   "history": "in-force",
   "checked_on": "2026-12-01"
