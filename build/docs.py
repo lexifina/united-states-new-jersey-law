@@ -198,8 +198,7 @@ is cached on disk and never fetched twice.
 
 ## What AI models did
 
-This repository was built on 28 October 2026 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus
-5.5** (model id `claude-opus-5-5`), from a brief set by the user at Lexifina: to bring US state law into git in the same
+This repository was built on 28 October 2026 by an AI model, from a brief set by the user at Lexifina: to bring US state law into git in the same
 form as the US Code history. The model wrote `build/`, `tools/nj.py` and these documents, ran the commands above, and
 chose the route when the Legislature's hosts could not be reached. **No model wrote or edited any statutory text, and no
 model is called when the history is built.** Every word comes from the Legislature's file; every date from the Internet

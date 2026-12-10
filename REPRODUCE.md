@@ -74,5 +74,5 @@ Captures whose content is identical to the one before give no commits.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-Every word comes from the Legislature's file; every date from the Internet Archive's capture records; every chapter-law
-credit from the sections' own source notes. The work has not been reviewed line by line by a lawyer.
+Every word comes from the Legislature's file; every date from the Internet Archive's capture records; every chapter-law credit from the sections'
+own source notes. The work has not been reviewed line by line by a lawyer.
